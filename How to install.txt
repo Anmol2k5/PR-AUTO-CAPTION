@@ -1,0 +1,17 @@
+1. Copy the com.autocaption folder to the following locations:
+Win: C:\Program Files (x86)\Common Files\Adobe\CEP\extensions\
+Mac: System drive/Library/Application Support/Adobe/CEP/extensions
+
+2. Run Add Keys.reg on Windows, and run install-as-admin on Mac.
+
+3. Open After Effects settings and check *Allow scripts to read/write and access the network.
+Win: Edit - Preferences - General
+Mac: After Effects CC - Preferences - General
+
+For After Effects CC 2019.1 or later:
+
+Win: Edit - Preferences - Scripts and Expressions
+Mac: After Effects CC - Preferences - Scripts and Expressions
+
+
+For more plug-ins, go to our site: INTRO-HD.NET

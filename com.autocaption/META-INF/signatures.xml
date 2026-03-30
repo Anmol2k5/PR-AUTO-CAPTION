@@ -1,0 +1,39 @@
+<signatures>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="PackageSignature">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+<Reference Type="http://www.w3.org/2000/09/xmldsig#Manifest" URI="#PackageContents">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<DigestValue>DqWlr8KLWXhI5Zo7nVGySXbo58LohN/Qe+SZNQoknY4=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue Id="PackageSignatureValue">mapC7CFC/LtidiS+zSmWf7HkHn0oS4/ZK04do37wR1xWGLTlZt60aHlOM6X+rfs+
+LbrUwJmBa9AhssMaV3Tm8f+syUCf+Oov5DSFfz90JlsWwqOkGxMlJBfqhyXxHlC1
+KRu20l/V6yQ2uixFJLZj1ha15y8iZsx+dxBCfrtDxHs=</SignatureValue>
+
+<KeyInfo>
+<X509Data>
+<X509Certificate>MIICATCCAWoCCQCtjZ8MGcVWkDANBgkqhkiG9w0BAQsFADBFMQswCQYDVQQGEwJQ
+TDEPMA0GA1UECAwGS3Jha293MRMwEQYDVQQKDApVbGFkemlzbGF1MRAwDgYDVQQD
+DAdHaXNtYXJ0MB4XDTI1MDcyMzEwNTE1MVoXDTM2MTAwOTEwNTE1MVowRTELMAkG
+A1UEBhMCUEwxDzANBgNVBAgMBktyYWtvdzETMBEGA1UECgwKVWxhZHppc2xhdTEQ
+MA4GA1UEAwwHR2lzbWFydDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA5xks
+evw+MF04DkEb5nGj5lbneU0JHrk+QBxq2pRg3/8FcAgF6IzWvcsGuqYcqBkh28wV
+T2k+r/3Wa+avm3mNaaq7hNN0yflt0A4NeeVJ+ImNAD7zYnNZjWze9RLLlnOBxtYu
+VZMHtmvs3BC4y7TbbebeBLOAGcKRRxN5GB0Ku60CAwEAATANBgkqhkiG9w0BAQsF
+AAOBgQCVX9sSavN949I50gzkOVFos8DR2UM2h8D943tB4RxLu2a2F8EkqXKPtwqt
+PsPo8Pff//P1Qx98qgpxU9oHaKs7c/cX2/yCWMF44e+TxdrlexeP5YuaBtCJXhtm
++jRmzswUZNHerGDGdzYrQ5nw5/Q9HAJl5ZIa4o5Q3s+nxstTPA==
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+<Object>
+<Manifest Id="PackageContents">
+<Reference URI="mimetype"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>b07Onu9cTlGK1WpvgtFOlfk+Tl0HscuNIt6GZtesPX8=</DigestValue></Reference><Reference URI="index.html"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>jBx9EMJdUN9EXlkr85fNHsQ4mbhJXt7dPkssZ3ovJP4=</DigestValue></Reference><Reference URI="host/index.jsx"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>1lGfs8xOuWPZobWv1No9VEa8v2r2jyQ5fubpm9LhPkk=</DigestValue></Reference><Reference URI="css/index.css"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>hBoKIxVJ38yQdRo+9miImWl+9KD0Vjlech1JR93f3GQ=</DigestValue></Reference><Reference URI="js/index.js"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>3dAZ3qV41fjNxwk+AwU10reP58vG+e4mh8pfpYv5s4Y=</DigestValue></Reference><Reference URI="CSXS/manifest.xml"><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>lFfXFt05O0hwkBwofAbByyNhSqh/WyMcQGs/+bgimwo=</DigestValue></Reference></Manifest>
+</Object>
+</Signature>
+</signatures>
